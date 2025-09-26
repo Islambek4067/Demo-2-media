@@ -1,0 +1,302 @@
+body {
+  height: 100vh;
+  background-color: aliceblue;
+}
+.head div {
+  display: flex;
+  align-items: center;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid black;
+}
+.head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.first-p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 780px;
+}
+.box1 {
+  padding: 20px;
+  width: 800px;
+  margin-left: 250px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-color: rgb(207, 219, 228);
+  border-radius: 20px;
+}
+.temp1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.box2 {
+  width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 80px;
+}
+.box2-right {
+  display: flex;
+  gap: 20px;
+}
+.input {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 2px solid black;
+  padding: 5px 10px 5px 10px;
+}
+input {
+  border: none;
+  outline: none;
+  background: none;
+}
+.just-text {
+  display: flex;
+  justify-content: space-between;
+  width: 1100px;
+  margin-left: 80px;
+}
+.temp-work {
+  width: 800px;
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  margin-left: 40px;
+}
+.temp-work > div {
+  background-color: white;
+  flex: 1;
+  padding: 30px;
+  border-radius: 20px;
+}
+.lang {
+  display: flex;
+  gap: 10px;
+}
+.level {
+  display: flex;
+  gap: 10px;
+}
+.level p {
+  border: 2px rgb(245, 245, 25) solid;
+}
+.level > div {
+  align-items: center;
+  display: flex;
+
+  border: 2px rgb(245, 245, 25) solid;
+  height: 20px;
+}
+.num {
+  background-color: rgb(245, 245, 25);
+}
+.lang-level {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.html {
+  color: rgb(21, 157, 216);
+}
+.css {
+  color: rgb(21, 63, 216);
+}
+.js {
+  color: pink;
+}
+.api {
+  color: aquamarine;
+}
+.adv-num {
+  background-color: orange;
+}
+.jun-num {
+  background-color: aquamarine;
+}
+.temp-work > div > img {
+  border-radius: 10px;
+}
+.spec-check {
+  position: absolute;
+  background-color: green;
+  border-radius: 50%;
+  padding: 2px;
+  top: 20px;
+  right: 105px;
+}
+.bag {
+  position: relative;
+}
+.position p {
+  color: white;
+  padding: 0 10px 0 10px;
+
+  border-radius: 10px;
+}
+.position {
+  display: flex;
+  gap: 10px;
+  position: absolute;
+  background: none !important;
+  top: 20px;
+  left: 215px;
+}
+.possec {
+  left: 240px;
+}
+
+@media (max-width: 480px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .head {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .head div {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .box1 {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .first-p {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  .first-p h2 {
+    text-align: center;
+    font-size: 1.5rem;
+  }
+
+  .box2 {
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .input {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .input input {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .box2-right {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .just-text {
+    flex-direction: column;
+    gap: 10px;
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  .temp-work {
+    flex-direction: column;
+    width: 90%;
+    margin: 20px auto;
+    gap: 20px;
+  }
+
+  .temp-work > div {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .temp-work > div > img {
+    width: 100% !important;
+    height: 150px !important;
+    object-fit: cover;
+  }
+
+  .lang {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .lang p {
+    font-size: 0.8rem;
+    padding: 2px 5px;
+  }
+
+  .level {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .lang-level {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .position {
+    position: static !important;
+    margin-top: 10px;
+    justify-content: flex-start;
+  }
+
+  .possec {
+    left: auto !important;
+  }
+
+  .position p {
+    font-size: 0.8rem;
+    padding: 2px 8px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+
+  p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .temp1 {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .temp1 img {
+    align-self: center;
+  }
+}
